@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>尤长靖 | 音乐才子</title>
+  <link rel="stylesheet" href="./index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="./西柚正面.webp" alt="西柚" title="西柚">
+        <span>尤长靖</span>
+      </div>
+      <ul class="nav">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#intro">个人简介</a></li>
+        <li><a href="#music">音乐作品 & 节目经历</a></li>
+        <li><a href="#achievements">成就荣誉</a></li>
+        <li><a href="#activities">社会活动</a></li>
+      </ul>
+      <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+  <section id="home" class="hero">
+    <!-- 照片轮播 -->
+    <div class="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./舞台高光.jpg" alt="尤长靖舞台表演">
+          <div class="carousel-caption">
+            <h2>舞台高光时刻</h2>
+            <p>用音乐传递梦想</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="./披荆斩棘.jpg" alt="尤长靖获奖">
+          <div class="carousel-caption">
+            <h2>荣誉时刻</h2>
+            <p>《披荆斩棘4》总冠军</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="./照片.jpg" alt="尤长靖照片">
+          <div class="carousel-caption">
+            <h2>音乐才子</h2>
+            <p>用才华点亮舞台</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control prev" onclick="moveCarousel(-1)">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="carousel-control next" onclick="moveCarousel(1)">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+      <div class="carousel-indicators">
+        <span class="indicator active" onclick="currentCarousel(0)"></span>
+        <span class="indicator" onclick="currentCarousel(1)"></span>
+        <span class="indicator" onclick="currentCarousel(2)"></span>
+      </div>
+    </div>
+  </section>
+  <section id="intro" class="intro">
+    <div class="container">
+      <h2 class="section-title">
+        <span>🍊</span> 个人简介
+      </h2>
+      <div class="intro-content">
+        <div class="intro-image">
+          <img src="./个人介绍照片.jpg" alt="个人介绍照片">
+        </div>
+        <div class="intro-text">
+          <p><strong>姓名：</strong>尤长靖</p>
+          <p><strong>出生日期：</strong>1994年9月19日</p>
+          <p><strong>国籍：</strong>马来西亚</p>
+          <p><strong>祖籍：</strong>中国福建</p>
+          <p><strong>职业：</strong>歌手</p>
+          <p><strong>经纪公司：</strong>香蕉娱乐</p>
+          <p><strong>粉丝名：</strong>西柚</p>
+          <p><strong>应援色：</strong>西柚色</p>
+          <p class="intro-desc">
+            尤长靖，1994年出生于马来西亚柔佛州，华语流行乐男歌手。自幼展现音乐天赋，后赴中国南京艺术学院深造，正式踏上音乐追梦之旅。2016年加入香蕉娱乐成为练习生，历经严格训练。2018年参加爱奇艺偶像男团选秀节目《偶像练习生》，获得第九名成功出道，加入男团NINE
+            PERCENT。2024年参加音乐综艺《披荆斩棘4》，并成为节目史上最年轻的总冠军。他以其独特的嗓音和音乐才华，在华语乐坛逐渐崭露头角。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="music" class="timeline-section">
+    <div class="container">
+      <h2 class="section-title">
+        <span>🍊</span> 音乐作品 & 节目经历
+      </h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">2018</div>
+          <div class="timeline-content">
+            <h3>《偶像练习生》</h3>
+            <p>2018年作为练习生参加爱奇艺偶像男团选秀节目，获得第九名成功出道，加入男团NINE PERCENT。</p>
+            <div class="timeline-media">
+              <img src="./photo1.jpg" alt="偶像练习生">
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-date">2019</div>
+          <div class="timeline-content">
+            <h3>《青春有你》</h3>
+            <p>2019年作为学长参与节目录制，分享自己的练习生经验。</p>
+            <div class="timeline-media">
+              <img src="./photo2.jpg" alt="青春有你">
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-date">2021</div>
+          <div class="timeline-content">
+            <h3>个人专辑《AZORAland》</h3>
+            <p>2021年发行个人首张专辑，展现个人音乐风格和才华。</p>
+            <div class="timeline-media">
+              <img src="./photo3.jpg" alt="AZORAland">
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2024</div>
+          <div class="timeline-content">
+            <h3>《披荆斩棘4》</h3>
+            <p>2024年参加音乐综艺《披荆斩棘4》，并成为节目史上最年轻的总冠军。</p>
+            <div class="timeline-media">
+              <img src="./photo4.jpg" alt="披荆斩棘4">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="achievements" class="achievements">
+    <div class="container">
+      <h2 class="section-title">
+        <span>🍊</span> 成就荣誉
+      </h2>
+      <div class="achievements-grid">
+        <div class="achievement-item">
+          <div class="achievement-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3>《偶像练习生》第九名</h3>
+          <p>2018年通过选秀节目成功出道</p>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <h3>《披荆斩棘4》总冠军</h3>
+          <p>2024年成为节目史上最年轻的总冠军</p>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon">
+            <i class="fas fa-globe-asia"></i>
+          </div>
+          <h3>中马文化交流使者</h3>
+          <p>2024年受邀参加世界互联网大会并发表演讲</p>
+        </div>
+        <div class="achievement-item">
+          <div class="achievement-icon">
+            <i class="fas fa-music"></i>
+          </div>
+          <h3>新生代实力歌手</h3>
+          <p>凭借独特嗓音和音乐才华获得广泛认可</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="activities" class="activities">
+    <div class="container">
+      <h2 class="section-title">
+        <span>🍊</span> 社会活动
+      </h2>
+      <div class="activities-content">
+        <div class="activity-item">
+          <h3>世界互联网大会</h3>
+          <p>2024年，尤长靖受邀参加世界互联网大会乌镇峰会互联网文化交流互鉴论坛，并发表演讲。他用亲身经历讲述如何用音乐拉近不同国家民众的情感距离，用音乐架起中马两国文化互联的桥梁。</p>
+        </div>
+        <div class="activity-item">
+          <h3>公益活动</h3>
+          <p>尤长靖积极参与各类公益活动，关注教育、环保等领域，用自己的影响力传递正能量，为社会做出贡献。</p>
+        </div>
+        <div class="activity-item">
+          <h3>文化交流</h3>
+          <p>作为马来西亚华人，尤长靖致力于促进中马两国文化交流，通过音乐作品和公开活动，展现多元文化的魅力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <p>用音乐传递梦想，用才华点亮舞台</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="#home">首页</a></li>
+            <li><a href="#intro">个人简介</a></li>
+            <li><a href="#music">音乐作品</a></li>
+            <li><a href="#shows">节目经历</a></li>
+            <li><a href="#achievements">成就荣誉</a></li>
+            <li><a href="#activities">社会活动</a></li>
+          </ul>
+        </div>
+        <div class="footer-sources">
+          <h4>图片来源</h4>
+          <p>本网站图片来源于微博，抖音等多个平台，均为用户上传，仅供学习交流使用。如发现侵权，请联系我们。</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>DESIGN BY CHENYING</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function checkLoginStatus() {
+      const isLogin = localStorage.getItem('isLogin');
+      if (!isLogin) {
+        window.location.href = 'login.html';
+      }
+    }
+    window.addEventListener('load', checkLoginStatus);
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.carousel-item');
+    const indicators = document.querySelectorAll('.indicator');
+
+    function showSlide(index) {
+      slides.forEach(slide => {
+        slide.classList.remove('active');
+      });
+      indicators.forEach(indicator => {
+        indicator.classList.remove('active');
+      });
+      slides[index].classList.add('active');
+      indicators[index].classList.add('active');
+      currentSlide = index;
+    }
+
+    function moveCarousel(n) {
+      let newIndex = currentSlide + n;
+      if (newIndex >= slides.length) newIndex = 0;
+      else if (newIndex < 0) newIndex = slides.length - 1;
+      showSlide(newIndex);
+    }
+    function currentCarousel(index) {
+      showSlide(index);
+    }
+    setInterval(() => {
+      moveCarousel(1);
+    }, 5000);
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    menuToggle.addEventListener('click', function () {
+      nav.classList.toggle('active');
+    });
+    const fadeElements = document.querySelectorAll('.section-title, .intro-content, .timeline-item, .achievement-item, .activity-item');
+    function checkFade() {
+      fadeElements.forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const elementVisible = 150;
+        if (elementTop < window.innerHeight - elementVisible) {
+          element.classList.add('visible');
+        }
+      });
+    }
+    window.addEventListener('load', checkFade);
+    window.addEventListener('scroll', checkFade);
+  </script>
+</body>
+
+</html>
